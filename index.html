@@ -1,0 +1,310 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RIM Luxury Digital Agency</title>
+  <meta name="description" content="وكالة رقمية فاخرة تقدم خدمات تصميم وتطوير وتسويق بأسلوب VIP عالمي." />
+  <meta name="keywords" content="وكالة رقمية, تصميم فاخر, خدمات رقمية, luxury agency, web design" />
+  <meta name="author" content="RIM Luxury Agency" />
+  <meta property="og:title" content="RIM Luxury Digital Agency" />
+  <meta property="og:description" content="Prestige. Power. Exclusive digital services." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="logo.jpg" />
+  <link rel="icon" href="logo.jpg" type="image/jpeg" />
+  <link rel="preload" href="logo.jpg" as="image" />
+  <link rel="preload" href="photo_2026-02-27_22-46-32.jpg" as="image" />
+  <link rel="preload" href="photo_2026-02-27_22-46-35.jpg" as="image" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="loading-screen" id="loadingScreen" aria-hidden="true">
+    <div class="loading-logo-wrap">
+      <img src="logo.jpg" alt="RIM Logo" class="loading-logo" />
+      <div class="loading-ring"></div>
+    </div>
+    <p class="loading-text" data-i18n="loading">تهيئة التجربة الفاخرة...</p>
+  </div>
+
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="ambient-reflections" aria-hidden="true"></div>
+
+  <header class="navbar glass" id="top">
+    <a href="#top" class="brand">
+      <span class="logo-glow-wrap">
+        <img src="logo.jpg" alt="RIM" class="brand-logo" />
+      </span>
+      <span class="brand-text">RIM Luxury</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#services" data-i18n="nav_services">الخدمات</a>
+      <a href="#why" data-i18n="nav_why">لماذا نحن</a>
+      <a href="#portfolio" data-i18n="nav_portfolio">أعمالنا</a>
+      <a href="#testimonials" data-i18n="nav_testimonials">الآراء</a>
+      <a href="#contact" data-i18n="nav_contact">تواصل</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="lang-switcher" role="group" aria-label="Language switcher">
+      <button class="lang-btn active" data-lang="ar">AR</button>
+      <button class="lang-btn" data-lang="fr">FR</button>
+    </div>
+  </header>
+
+  <div class="menu-backdrop" id="menuBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-head">
+      <strong data-i18n="menu_title">القائمة</strong>
+      <button class="menu-close" id="menuClose" data-i18n="menu_close">إغلاق</button>
+    </div>
+    <nav class="mobile-menu-links">
+      <a href="#services" data-i18n="nav_services">الخدمات</a>
+      <a href="#why" data-i18n="nav_why">لماذا نحن</a>
+      <a href="#portfolio" data-i18n="nav_portfolio">أعمالنا</a>
+      <a href="#testimonials" data-i18n="nav_testimonials">الآراء</a>
+      <a href="#contact" data-i18n="nav_contact">تواصل</a>
+    </nav>
+  </aside>
+
+  <main>
+    <section class="hero" id="hero">
+      <canvas id="particlesCanvas" aria-hidden="true"></canvas>
+      <div class="hero-content reveal-up">
+        <p class="kicker" data-i18n="hero_kicker">PREMIUM DIGITAL AGENCY</p>
+        <h1 data-i18n="hero_title">واجهة رقمية تليق بعلامتك الفاخرة</h1>
+        <p class="hero-sub" data-i18n="hero_sub">نصمم تجارب VIP ترفع قيمة علامتك وتحوّل الزائر إلى عميل مستعد للاستثمار.</p>
+
+        <div class="hero-cta">
+          <a href="#services" class="btn btn-gold shimmer" data-i18n="cta_order">اطلب الآن</a>
+          <a class="btn btn-outline" id="heroWhatsapp" target="_blank" rel="noopener" data-i18n="cta_whatsapp">تواصل عبر واتساب</a>
+        </div>
+      </div>
+      <div class="hero-orb" aria-hidden="true"></div>
+    </section>
+
+    <section class="section products" id="products">
+      <div class="section-head reveal-up">
+        <p class="kicker" data-i18n="products_kicker">TOP DIGITAL PRODUCTS</p>
+        <h2 data-i18n="products_title">منصات مطلوبة يومياً</h2>
+        <p class="products-sub" data-i18n="products_sub">اشتراكات رقمية أصلية بتسليم سريع ودعم احترافي.</p>
+      </div>
+
+      <div class="product-slider reveal-up">
+        <div class="product-track">
+          <article class="product-card">
+            <img src="assets/logos/netflix.svg" alt="Netflix" loading="lazy" />
+            <h3>Netflix</h3>
+            <p data-i18n="product_streaming">Streaming Premium</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/spotify.svg" alt="Spotify" loading="lazy" />
+            <h3>Spotify</h3>
+            <p data-i18n="product_music">Music Unlimited</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/youtube.svg" alt="YouTube Premium" loading="lazy" />
+            <h3>YouTube Premium</h3>
+            <p data-i18n="product_video">Video & Ad-Free</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/disneyplus.svg" alt="Disney Plus" loading="lazy" />
+            <h3>Disney+</h3>
+            <p data-i18n="product_family">Family Streaming</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/primevideo.png" alt="Prime Video" loading="lazy" />
+            <h3>Prime Video</h3>
+            <p data-i18n="product_movies">Movies & Series</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/shahid.svg" alt="Shahid VIP" loading="lazy" />
+            <h3>Shahid VIP</h3>
+            <p data-i18n="product_arabic">Arabic Premium</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/iptv.png" alt="IPTV" loading="lazy" />
+            <h3>IPTV</h3>
+            <p data-i18n="product_live">Live Channels</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/canva.png" alt="Canva Pro" loading="lazy" />
+            <h3>Canva Pro</h3>
+            <p data-i18n="product_design">Design Toolkit</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/appletv.png" alt="Apple TV Plus" loading="lazy" />
+            <h3>Apple TV+</h3>
+            <p data-i18n="product_series">Premium Originals</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/hulu.png" alt="Hulu" loading="lazy" />
+            <h3>Hulu</h3>
+            <p data-i18n="product_series">Premium Originals</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/crunchyroll.png" alt="Crunchyroll" loading="lazy" />
+            <h3>Crunchyroll</h3>
+            <p data-i18n="product_anime">Anime Streaming</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/deezer.png" alt="Deezer" loading="lazy" />
+            <h3>Deezer</h3>
+            <p data-i18n="product_music">Music Unlimited</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/chatgpt.png" alt="ChatGPT Plus" loading="lazy" />
+            <h3>ChatGPT Plus</h3>
+            <p data-i18n="product_ai">AI Productivity</p>
+          </article>
+          <article class="product-card">
+            <img src="assets/logos/twitch.png" alt="Twitch Turbo" loading="lazy" />
+            <h3>Twitch Turbo</h3>
+            <p data-i18n="product_gaming">Gaming Premium</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-head reveal-up">
+        <p class="kicker" data-i18n="services_kicker">OUR SERVICES</p>
+        <h2 data-i18n="services_title">باقات رقمية بمستوى تنفيذي</h2>
+      </div>
+
+      <div class="cards">
+        <article class="service-card reveal-up" data-service="Basic">
+          <h3 data-i18n="basic_title">Basic</h3>
+          <p data-i18n="basic_desc">حزمة انطلاق احترافية لهوية قوية وحضور رقمي أنيق.</p>
+          <ul>
+            <li data-i18n="basic_li1">Landing Page فاخرة</li>
+            <li data-i18n="basic_li2">هوية بصرية أساسية</li>
+            <li data-i18n="basic_li3">دعم 14 يوم</li>
+          </ul>
+          <button class="btn btn-card choose-service" data-package="Basic" data-i18n="choose_package">اختيار الباقة</button>
+        </article>
+
+        <article class="service-card featured reveal-up" data-service="Premium">
+          <span class="badge" data-i18n="most_requested">الأكثر طلباً</span>
+          <h3 data-i18n="premium_title">Premium</h3>
+          <p data-i18n="premium_desc">حل متكامل يجمع التصميم الراقي مع تجربة مستخدم عالية التحويل.</p>
+          <ul>
+            <li data-i18n="premium_li1">موقع متعدد الأقسام</li>
+            <li data-i18n="premium_li2">أنيميشنات فاخرة</li>
+            <li data-i18n="premium_li3">SEO + تحسين الأداء</li>
+          </ul>
+          <button class="btn btn-card choose-service" data-package="Premium" data-i18n="choose_package">اختيار الباقة</button>
+        </article>
+
+        <article class="service-card reveal-up" data-service="Elite">
+          <h3 data-i18n="elite_title">Elite</h3>
+          <p data-i18n="elite_desc">تجربة وكالة عالمية كاملة لعلامات تبحث عن الهيمنة الرقمية.</p>
+          <ul>
+            <li data-i18n="elite_li1">استراتيجية + تصميم + تطوير</li>
+            <li data-i18n="elite_li2">لوحة تحكم وتقارير</li>
+            <li data-i18n="elite_li3">إدارة مستمرة VIP</li>
+          </ul>
+          <button class="btn btn-card choose-service" data-package="Elite" data-i18n="choose_package">اختيار الباقة</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section why" id="why">
+      <div class="section-head reveal-up">
+        <p class="kicker" data-i18n="why_kicker">WHY CHOOSE US</p>
+        <h2 data-i18n="why_title">الأداء، الرقي، والنتائج</h2>
+      </div>
+
+      <div class="why-grid">
+        <article class="why-card reveal-up">
+          <div class="icon-wrap">✦</div>
+          <h3 data-i18n="why1_title">تصميم فاخر مخصص</h3>
+          <p data-i18n="why1_desc">كل عنصر مصمم خصيصاً ليعكس قوة علامتك بعيداً عن القوالب الجاهزة.</p>
+        </article>
+        <article class="why-card reveal-up">
+          <div class="icon-wrap">⚡</div>
+          <h3 data-i18n="why2_title">سرعة وتجربة سلسة</h3>
+          <p data-i18n="why2_desc">واجهة سريعة جداً مع حركة ناعمة تحفظ فخامة التجربة.</p>
+        </article>
+        <article class="why-card reveal-up">
+          <div class="icon-wrap">♛</div>
+          <h3 data-i18n="why3_title">تموضع Premium</h3>
+          <p data-i18n="why3_desc">نرفع القيمة النفسية لخدماتك ليصبح السعر انعكاساً منطقيًا للهيبة.</p>
+        </article>
+      </div>
+
+      <div class="stats reveal-up">
+        <div class="stat"><span class="counter" data-target="120">0</span><small data-i18n="stat1">مشروع فاخر</small></div>
+        <div class="stat"><span class="counter" data-target="96">0</span><small data-i18n="stat2">رضا العملاء %</small></div>
+        <div class="stat"><span class="counter" data-target="12">0</span><small data-i18n="stat3">شركاء دوليون</small></div>
+      </div>
+    </section>
+
+    <section class="section portfolio" id="portfolio">
+      <div class="section-head reveal-up">
+        <p class="kicker" data-i18n="portfolio_kicker">PORTFOLIO</p>
+        <h2 data-i18n="portfolio_title">لمحات من أعمالنا</h2>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="portfolio-card reveal-up">
+          <img src="photo_2026-02-27_22-46-32.jpg" alt="Luxury Project 1" loading="lazy" />
+          <div class="portfolio-overlay">
+            <h3>Luxury Brand Site</h3>
+            <p data-i18n="portfolio_desc">تجربة سينمائية بعناصر تفاعلية عالية الجودة.</p>
+          </div>
+        </article>
+        <article class="portfolio-card reveal-up">
+          <img src="photo_2026-02-27_22-46-35.jpg" alt="Luxury Project 2" loading="lazy" />
+          <div class="portfolio-overlay">
+            <h3>Elite Conversion Funnel</h3>
+            <p data-i18n="portfolio_desc">رحلة مستخدم تزيد الثقة والتحويل في السوق الفاخر.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="section-head reveal-up">
+        <p class="kicker" data-i18n="testimonials_kicker">TESTIMONIALS</p>
+        <h2 data-i18n="testimonials_title">ماذا يقول عملاؤنا</h2>
+      </div>
+
+      <div class="testimonial-slider reveal-up" id="testimonialSlider">
+        <article class="testimonial active">
+          <p data-i18n="testi1">"النتيجة كانت أفخم بكثير من توقعاتنا. العملاء أصبحوا يتعاملون معنا كعلامة Premium حقيقية."</p>
+          <h4>CEO, Luxe Concept</h4>
+        </article>
+        <article class="testimonial">
+          <p data-i18n="testi2">"هوية قوية وتجربة مستخدم انسيابية رفعت الطلبات خلال أول شهر بشكل واضح."</p>
+          <h4>Founder, Novar Agency</h4>
+        </article>
+        <article class="testimonial">
+          <p data-i18n="testi3">"تفاصيل راقية، تنظيم ممتاز، والتزام تنفيذي بمستوى عالمي."</p>
+          <h4>Marketing Director, Prime House</h4>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-box reveal-up">
+        <p class="kicker" data-i18n="contact_kicker">CONTACT</p>
+        <h2 data-i18n="contact_title">لنصنع حضورك الرقمي الفاخر</h2>
+        <p data-i18n="contact_sub">اختر الباقة المناسبة ثم تواصل مباشرة عبر واتساب برسالة جاهزة.</p>
+        <a id="contactWhatsapp" class="btn btn-gold shimmer" target="_blank" rel="noopener" data-i18n="contact_cta">ابدأ عبر واتساب</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> RIM Luxury Agency. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
